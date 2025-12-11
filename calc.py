@@ -8,10 +8,10 @@ if o=="1":
     print("Addition of two no is:",a+b)
 
 if o=="2":
-    print("Addition of two no is:",a-b)
+    print("Subraction of two no is:",a-b)
 
 if o=="3":
-    print("Addition of two no is:",a*b)
+    print("Multiplication of two no is:",a*b)
 
 if o=="4":
-    print("Addition of two no is:",a/b)
+    print("Division of two no is:",a/b)
